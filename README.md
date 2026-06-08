@@ -39,7 +39,7 @@ async-weather-dashboard/
 ```
 
 ## 🚀 Live Demo
-🔗 **Live Site:** *(Will be updated after GitHub Pages deployment)*
+🔗 **Live Site:** [https://ganes-git.github.io/async-weather-dashboard/](https://ganes-git.github.io/async-weather-dashboard/)
 
 ## 🛠️ How to Run Locally
 To run this application locally, you can serve it using a lightweight local web server.
