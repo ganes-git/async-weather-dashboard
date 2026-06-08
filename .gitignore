@@ -1,0 +1,18 @@
+# CRITICAL — API keys must NEVER be committed
+.env
+.env.*
+*.env
+config.js
+secrets.js
+api-key.js
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Node
+node_modules/

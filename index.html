@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌤 Weather Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="A modern and responsive weather dashboard powered by OpenWeatherMap API using asynchronous JavaScript.">
+</head>
+<body>
+  <main>
+    <section id="weather-app" aria-label="Weather Dashboard">
+      <h1>🌤 Weather Dashboard</h1>
+
+      <!-- Search area -->
+      <div class="search-area">
+        <label for="city-input">Search for a city:</label>
+        <input type="text" id="city-input" placeholder="e.g. Chennai, London, Tokyo"
+               aria-label="City name input" />
+        <button id="search-btn" aria-label="Search weather">Get Weather</button>
+      </div>
+
+      <!-- Loading indicator — hidden by default -->
+      <div id="loading" hidden aria-live="polite">
+        <p>⏳ Fetching weather data...</p>
+      </div>
+
+      <!-- Error message area — hidden by default -->
+      <div id="error-message" hidden role="alert" aria-live="assertive">
+      </div>
+
+      <!-- Weather result card — hidden by default -->
+      <div id="weather-card" hidden aria-live="polite">
+        <h2 id="city-name"></h2>
+        <p id="weather-description"></p>
+        <div class="weather-stats">
+          <div class="stat">
+            <span class="stat-label">Temperature</span>
+            <span id="temperature" class="stat-value"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Feels Like</span>
+            <span id="feels-like" class="stat-value"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Humidity</span>
+            <span id="humidity" class="stat-value"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Wind Speed</span>
+            <span id="wind-speed" class="stat-value"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Visibility</span>
+            <span id="visibility" class="stat-value"></span>
+          </div>
+        </div>
+        <p id="last-updated"></p>
+      </div>
+
+      <!-- Search history -->
+      <section id="recent-searches" aria-label="Recent searches">
+        <h3>Recent Searches</h3>
+        <ul id="history-list"></ul>
+      </section>
+    </section>
+  </main>
+
+  <!-- Script tags at bottom of body (ORDER MATTERS) -->
+  <script src="config.js"></script>
+  <script src="js/weather.js"></script>
+</body>
+</html>
